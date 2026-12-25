@@ -1,2 +1,4 @@
-# z_change-control-code-2-11
-Scratch: stands in for a repository that change control guards
+# A scratch repository
+
+It stands in for a guarded repository while change control is shown to hold. Nothing here is used, and
+it is archived afterwards.
